@@ -1,18 +1,20 @@
 # RDS
 
+New here, or an agent picking this up? Read [docs/START_HERE.md](docs/START_HERE.md) first. It covers the data and results layout, how to run each dataset and what is still to do.
+
 ## ChargeAI peak-fit plots
 
 Run the workflow from this directory with Matplotlib and ReportLab in your
 Python environment and Poppler (`pdftotext`, `pdftoppm`) on your PATH.
 
 ```sh
-./workflow.sh -i chargeAI/voltage-run-18-11-26 -o results/voltage-run-18-11-26
-./workflow.sh -i chargeAI -o results/all-scans
+scripts/workflow.sh -i data/20261209/chargeAI/voltage-run-18-11-26 -o results/Nov_CRDS_1209/voltage-run-18-11-26
+scripts/workflow.sh -i data/20261209/chargeAI -o results/Nov_CRDS_1209/all-scans
 ```
 
 The input can also be a per-run `*_peaks.csv` in the original scan tree.
 Set `PYTHON` to select an interpreter, for example
-`PYTHON=/opt/anaconda3/bin/python3 ./workflow.sh -i chargeAI -o results/all-scans`.
+`PYTHON=/opt/anaconda3/bin/python3 scripts/workflow.sh -i data/20261209/chargeAI -o results/Nov_CRDS_1209/all-scans`.
 
 Extraction reads the full-precision `*_peaks.csv` files and keeps the `Fit` rows
 for peaks 1 and 2 of V50, p1 slope, and step height. It writes

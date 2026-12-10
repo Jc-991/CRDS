@@ -22,8 +22,8 @@ NAME = re.compile(r"waveforms_(?:methaneFrac(?P<ch4>[\d.]+)_)?FC_5kV_THGEMs_"
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--data", type=Path, default=ROOT / "xmas_charge_peaks")
-    parser.add_argument("--output", type=Path, default=ROOT / "results/xmas-charge-peaks-input")
+    parser.add_argument("--data", type=Path, default=ROOT / "data/20261209/xmas_charge_peaks")
+    parser.add_argument("--output", type=Path, default=ROOT / "results/xmas_CRDS_1209/xmas-charge-peaks-input")
     args = parser.parse_args()
     header = ("| Run | Settings ID | V0 (V) | V1 (V) | V2 (V) | V3 (V) | V4 (V) | Pressure (mbar) "
               "| Methane (%) | Exposure (s) | V43+21/P (kV/bar) |\n|---|---|" + "---:|" * 9)

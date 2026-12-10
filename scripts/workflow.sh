@@ -3,7 +3,7 @@ set -euo pipefail
 
 usage() {
     cat <<'EOF'
-Usage: ./workflow.sh -i INPUT -o OUTPUT_DIRECTORY [-c CONDITIONS_DIRECTORY] [-s SCALE]
+Usage: scripts/workflow.sh -i INPUT -o OUTPUT_DIRECTORY [-c CONDITIONS_DIRECTORY] [-s SCALE]
 
 INPUT is a ChargeAI dataset directory, one scan directory, or a
 *_peaks.csv in <scan>/charge/<run>/results/.
@@ -38,7 +38,7 @@ if [[ "$scale" != linear && "$scale" != log && "$scale" != both ]]; then
     exit 2
 fi
 
-repo=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)
+scripts=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)
 python=${PYTHON:-python3}
 export PYTHONDONTWRITEBYTECODE=1
 if ! "$python" -c 'import matplotlib' >/dev/null 2>&1; then
@@ -47,6 +47,6 @@ if ! "$python" -c 'import matplotlib' >/dev/null 2>&1; then
 fi
 
 csv="$output/charge_fit_results.csv"
-"$python" "$repo/scripts/extract_charge_fits.py" --data "$input" --output "$csv" ${conditions[@]+"${conditions[@]}"}
-"$python" "$repo/scripts/plot_charge_fits.py" --input "$csv" --output "$output/plots" --scale "$scale"
-"$python" "$repo/scripts/charge_diagnostics.py" --data "$input" --output "$output" --scale "$scale"
+"$python" "$scripts/extract_charge_fits.py" --data "$input" --output "$csv" ${conditions[@]+"${conditions[@]}"}
+"$python" "$scripts/plot_charge_fits.py" --input "$csv" --output "$output/plots" --scale "$scale"
+"$python" "$scripts/charge_diagnostics.py" --data "$input" --output "$output" --scale "$scale"

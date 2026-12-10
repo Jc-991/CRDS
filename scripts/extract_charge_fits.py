@@ -120,7 +120,7 @@ def extract(dataset, conditions, bad_runs, scan_filter=None):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--data", type=Path, default=ROOT / "chargeAI",
+    parser.add_argument("--data", type=Path, default=ROOT / "data/20261209/chargeAI",
                         help="dataset directory, scan directory, or per-run peak CSV")
     parser.add_argument("--scan", help="extract a single scan by directory name")
     parser.add_argument("--conditions", type=Path, default=CONDITIONS,
