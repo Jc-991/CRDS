@@ -1,0 +1,17 @@
+file,estimator,unit,n_total,n_valid,peak,mode,low,high,status,scheme,width_method,yield_method,mean,mean_se,width,width_se,yield,yield_se,fit_status,fit_low,fit_high,fit_n,fit_fraction,fit_density
+waveforms_qa.root,slope_v50_mV_us,mV/us,12737,0,,,,,no_valid_entries,Count,rms,count,,,,,,,,,,,,
+waveforms_qa.root,slope_v50_mV_us,mV/us,12737,0,,,,,no_valid_entries,Fit,sigma,integral,,,,,,,not_attempted,,,,,
+waveforms_qa.root,v50_mV,mV,12737,0,,,,,no_valid_entries,Count,rms,count,,,,,,,,,,,,
+waveforms_qa.root,v50_mV,mV,12737,0,,,,,no_valid_entries,Fit,sigma,integral,,,,,,,not_attempted,,,,,
+waveforms_qa.root,slope_20_80_mV_us,mV/us,12737,287,1,9.743786598534488,4.880330836074317,2101.7976785241644,resolved,Count,rms,count,43.420698354248515,10.234898605520312,173.08784113007636,53.58425382719629,287,16.941074346097416,,,,,,
+waveforms_qa.root,slope_20_80_mV_us,mV/us,12737,287,1,9.743786598534488,4.880330836074317,2101.7976785241644,resolved,Fit,sigma,integral,8.731025356242966,2.4823801546988062,9.141637866447198,2.22264999613944,378.94423647074836,94.30209660999213,fitted,4.880330836074317,23.029668619156723,229,0.6043105501030019,16.537176384714233
+waveforms_qa.root,slope_20_80_fit_mV_us,mV/us,12737,287,1,10.731587365209034,4.933956420912351,5282.066478162958,resolved,Count,rms,count,94.28402869692037,26.244102058699358,443.82803805086985,132.8316804634347,287,16.941074346097416,,,,,,
+waveforms_qa.root,slope_20_80_fit_mV_us,mV/us,12737,287,1,10.731587365209034,4.933956420912351,5282.066478162958,resolved,Fit,sigma,integral,,,,,,,unresolved_core,4.933956420912351,33.634437255226246,236,,
+waveforms_qa.root,p1_mV_us,mV/us,12737,2,,,,,insufficient_entries,Count,rms,count,,,,,,,,,,,,
+waveforms_qa.root,p1_mV_us,mV/us,12737,2,,,,,insufficient_entries,Fit,sigma,integral,,,,,,,not_attempted,,,,,
+waveforms_qa.root,step_height_mV,mV,12737,492,1,88.8013690908401,64.5327442683662,1922.6206954650997,resolved,Count,rms,count,114.75520890375549,5.1609535464538405,114.35909137777087,36.103376629635164,492,22.181073012818835,,,,,,
+waveforms_qa.root,step_height_mV,mV,12737,492,1,88.8013690908401,64.5327442683662,1922.6206954650997,resolved,Fit,sigma,integral,96.02586619023262,1.1648913079985657,17.062106520378105,1.3024249497471263,452.02582403005607,26.91910942934744,fitted,64.5327442683662,119.70076893443293,400,0.8849051950921353,10.569164647021008
+waveforms_qa.root,template_height_mV,mV,12737,598,1,76.07688155788098,56.9797366818245,2189.374140012055,resolved,Count,rms,count,106.61380508167534,5.0136367080746504,122.50111087337335,36.77724952849969,598,24.454038521274967,,,,,,
+waveforms_qa.root,template_height_mV,mV,12737,598,1,76.07688155788098,56.9797366818245,2189.374140012055,resolved,Fit,sigma,integral,83.79776333422694,0.8906878010580017,15.145640769345862,1.002310240182922,499.7711720750706,26.28022997811711,fitted,56.9797366818245,108.24097462724953,454,0.9084157417783287,13.16417404208222
+waveforms_qa.root,decay_corrected_height_mV,mV,12737,0,,,,,no_valid_entries,Count,rms,count,,,,,,,,,,,,
+waveforms_qa.root,decay_corrected_height_mV,mV,12737,0,,,,,no_valid_entries,Fit,sigma,integral,,,,,,,not_attempted,,,,,
